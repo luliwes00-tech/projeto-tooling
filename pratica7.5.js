@@ -9,8 +9,6 @@ if(valor >= 15.000) {
         console.log("Julia ficara em casa")
 }
  */
-    
-
 
 /* --------- exercicio if else
     let nota = 8
@@ -36,6 +34,7 @@ else if(salarioAlto >= 3.000 && salarioAlto <= 9.999) {
 }
 */
 
+/*
 let minutos = 0.5
 
 if (minutos < 1){
@@ -47,3 +46,50 @@ else if (minutos == 1 && minutos <= 2) {
 else{
     console.log("medalha de BRONZE")
 }
+*/
+
+/*
+let diasemana = 2;
+
+switch(diasemana){
+    case 1: 
+    console.log("domingo");
+    break;
+    case 2:
+    console.log("segunda")
+    break
+ default:
+}
+*/
+
+/*
+let letra = "A";
+switch (letra) {
+  case "A":
+    console.log("excelente");
+    break;
+  case "B":
+    console.log("bom");
+    break;
+  case "C":
+    console.log("regular");
+    break;
+  case "D":
+    console.log("ruim");
+    break;
+  case "F":
+    console.log("insuficiente");
+    break;
+}
+*/
+
+/*
+let idade = 26
+let id = false
+
+if(idade>=18 && id === true) {
+    console.log("menor de idade")
+} else {
+console.log("maior de idade")
+}
+*/
